@@ -1,0 +1,38 @@
+{
+  "name": "@vinimay/database",
+  "version": "0.1.0",
+  "module": "src/index.ts",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "require": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "db:generate": "bunx prisma generate",
+    "db:migrate": "bunx prisma migrate dev --name init",
+    "db:deploy": "bunx prisma migrate deploy"
+  },
+  "dependencies": {
+    "@vinimay/eslint-config": "workspace:*",
+    "@vinimay/prettier-config": "workspace:*",
+    "@vinimay/typescript-config": "workspace:*",
+    "@prisma/client": "^7.2.0",
+    "@prisma/extension-accelerate": "^3.0.1"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "prisma": "^7.2.0"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  }
+}

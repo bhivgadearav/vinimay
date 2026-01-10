@@ -1,0 +1,17 @@
+{
+  "name": "server",
+  "module": "src/index.ts",
+  "type": "module",
+  "private": true,
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "@vinimay/typescript-config": "workspace:*",
+    "@vinimay/prettier-config": "workspace:*",
+    "@vinimay/eslint-config": "workspace:*"
+  }
+}

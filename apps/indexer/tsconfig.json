@@ -1,0 +1,3 @@
+{
+  "extends": "@vinimay/typescript-config/base.json"
+}
