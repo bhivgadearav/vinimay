@@ -1,7 +1,7 @@
 use anchor_lang::prelude::*;
 
 #[error_code]
-pub enum vinimayErrorCodes {
+pub enum VinimayErrorCode {
     #[msg("Program already initialized.")]
     ProgramInitialized,
     #[msg("Amount value sent is zero.")]

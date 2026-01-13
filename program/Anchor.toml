@@ -6,7 +6,7 @@ resolution = true
 skip-lint = false
 
 [programs.localnet]
-vinimay = "22XZU4FA95TFfgEgmASYutYwubKZvqaz94YF6qqNkJ3s"
+vinimay = "sEqhjrqPfAVuKoYQkWz8ZYMgq9FBcDU1knTTM517mtB"
 
 [registry]
 url = "https://api.apr.dev"

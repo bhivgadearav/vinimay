@@ -12,3 +12,24 @@ generator client {
 datasource db {
   provider = "postgresql"
 }
+
+enum AssetType {
+    SOL // Native Solana
+    SPL // SPL Tokens (Token Program)
+    SPL2022 // SPL Tokens (Token 2022 Program)
+    NFT // Non-Fungible Tokens (NFTs)
+}
+
+model Trade {
+  id      Int     @id @default(autoincrement())
+  trader1 String
+  asset1 String
+  asset1Type AssetType
+  asset1Amount Int
+  trader2 String
+  asset2 String
+  asset2Type AssetType
+  asset2Amount Int
+  pda String
+  timestamp DateTime
+}

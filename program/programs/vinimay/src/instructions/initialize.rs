@@ -1,5 +1,6 @@
-use crate::state::{GlobalInfo, SellerInfo};
 use anchor_lang::prelude::*;
+
+use crate::{GLOBAL_INFO_STATIC_SEED, global_info::GlobalInfo};
 
 #[derive(Accounts)]
 pub struct Initialize<'info> {
@@ -14,4 +15,9 @@ pub struct Initialize<'info> {
            space = 8 + GlobalInfo::LEN,
        )]
     pub global_info: Account<'info, GlobalInfo>,
+}
+
+pub fn handler(ctx: Context<Initialize>) -> Result<()> {
+    msg!("Greetings from: {:?}", ctx.program_id);
+    Ok(())
 }
