@@ -13,11 +13,13 @@ pub struct Initialize<'info> {
            bump,
            payer = signer,
            space = 8 + GlobalInfo::LEN,
-       )]
+    )]
     pub global_info: Account<'info, GlobalInfo>,
 }
 
 pub fn handler(ctx: Context<Initialize>) -> Result<()> {
-    msg!("Greetings from: {:?}", ctx.program_id);
+    let global_info = &mut ctx.accounts.global_info;
+    global_info.is_initialized = true;
+    global_info.admin = *ctx.accounts.signer.key;
     Ok(())
 }
